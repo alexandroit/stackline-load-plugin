@@ -10,9 +10,16 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/load-plugin/)** | **[npm](https://www.npmjs.com/package/@stackline/load-plugin)** | **[Issues](https://github.com/alexandroit/stackline-load-plugin/issues)** | **[Repository](https://github.com/alexandroit/stackline-load-plugin)**
 
-**Current package version:** `1.0.5`
+**Current package version:** `1.0.6`
 
 ---
+
+## What's new in 1.0.6
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities.
 
 ## Why this package?
 
@@ -42,7 +49,7 @@ files.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/load-plugin@1.0.5` |
+| Package | `@stackline/load-plugin@1.0.6` |
 | Supported Node.js | `^20.19.0 || >=22.12.0` |
 | Module entry | `index.js` (ES modules) |
 | Runtime dependencies | 1 direct dependency |
